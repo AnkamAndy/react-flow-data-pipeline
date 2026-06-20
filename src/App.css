@@ -1,0 +1,130 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* ── Header ── */
+.header {
+  padding: 14px 24px 12px;
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+.header h1 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.header p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.legend {
+  margin-left: auto;
+  display: flex;
+  gap: 10px;
+}
+
+.legend-item {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.legend-item.source    { background: #312e81; color: #a5b4fc; border: 1px solid #4338ca; }
+.legend-item.transform { background: #451a03; color: #fcd34d; border: 1px solid #b45309; }
+.legend-item.sink      { background: #052e16; color: #6ee7b7; border: 1px solid #065f46; }
+
+/* ── Canvas ── */
+.canvas {
+  flex: 1;
+  overflow: hidden;
+}
+
+/* ── Shared node styles ── */
+.node {
+  padding: 10px 14px;
+  border-radius: 10px;
+  min-width: 130px;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+  transition: box-shadow 0.2s;
+}
+
+.node:hover {
+  box-shadow: 0 6px 24px rgba(0,0,0,0.6);
+}
+
+.node-icon {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.node-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #f1f5f9;
+}
+
+.node-sub {
+  font-size: 0.68rem;
+  color: #94a3b8;
+  margin-top: 2px;
+}
+
+/* ── Node variants ── */
+.node-source {
+  background: #1e1b4b;
+  border: 1px solid #4338ca;
+}
+
+.node-transform {
+  background: #1c1007;
+  border: 1px solid #b45309;
+}
+
+.node-sink {
+  background: #021c0e;
+  border: 1px solid #065f46;
+}
+
+/* ── React Flow overrides ── */
+.react-flow__edge-path {
+  stroke-width: 2;
+}
+
+.react-flow__controls {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+  color: #94a3b8;
+  fill: #94a3b8;
+}
+
+.react-flow__controls-button:hover {
+  background: #334155;
+}
+
+.react-flow__minimap {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #334155;
+}
